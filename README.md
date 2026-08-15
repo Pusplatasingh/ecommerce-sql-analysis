@@ -2,6 +2,15 @@
 
 A SQL portfolio project analyzing the classic **Online Retail** dataset using MySQL. The project takes a single messy flat file, normalizes it into a proper relational structure, and answers realistic business questions using joins, aggregation, subqueries, and window functions.
 
+## Tech Skills
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-4B8BBE?style=for-the-badge)
+![Data Modeling](https://img.shields.io/badge/Data%20Modeling-FF6F61?style=for-the-badge)
+![Window Functions](https://img.shields.io/badge/Window%20Functions-2E8B57?style=for-the-badge)
+![Query Optimization](https://img.shields.io/badge/Query%20Optimization-8A2BE2?style=for-the-badge)
+
 ## Dataset
 
 Online Retail dataset, transactional data for a UK based online retailer, containing invoice level records of products, quantities, prices, customers, and countries.
