@@ -47,7 +47,7 @@ Columns: `InvoiceNo`, `StockCode`, `Description`, `Quantity`, `InvoiceDate`, `Un
 2. Run `02_normalize.sql` to build the `customers` and `products` tables
 3. Run `03_analysis.sql` to execute the analysis queries
 
-**Note on data import:** `LOAD DATA INFILE` requires the CSV to be placed inside MySQL's `secure_file_priv` directory. Run `SHOW VARIABLES LIKE 'secure_file_priv';` to find that path on your machine, place `online_retail.csv` there, and use the full path in the `LOAD DATA INFILE` statement, not just the filename, a relative path will fail.
+**Note on data import:** `LOAD DATA INFILE` requires the CSV to be placed inside MySQL's `secure_file_priv` directory. Run `SHOW VARIABLES LIKE 'secure_file_priv';` to find that path on your machine, place `online_retail.csv` there, and use the full path in the `LOAD DATA INFILE` statement, not just the filename, a relative path will fail
 
 Two real data quality issues had to be handled during import, both already fixed in `01_setup.sql`:
 
@@ -56,12 +56,10 @@ Two real data quality issues had to be handled during import, both already fixed
 
 ## Key Findings
 
-- Revenue grew across the dataset's roughly thirteen month window, December 2010 through part of December 2011, reaching a cumulative running total of 10,644,560.42. November 2011 stands out sharply as the strongest single month at 1,509,496.33, more than double most earlier months, consistent with pre holiday season buying.
-- The highest revenue line item in the raw product ranking is DOTCOM POSTAGE, a shipping charge rather than a genuine product, along with POST and M (Manual) also appearing in the top twenty. Filtering those out, the strongest actual products by revenue are WHITE HANGING HEART T-LIGHT HOLDER, PARTY BUNTING, REGENCY CAKESTAND 3 TIER, and PAPER CRAFT LITTLE BIRDIE.
-- The same handful of top products repeatedly appear as the best seller across many different countries when ranked individually per country, suggesting demand for these items is broad rather than concentrated in one region.
-- Grouping revenue by customer and country together returned 8 more rows than grouping by customer alone, confirmed evidence of the multi country customer quirk documented and corrected in `notes.md`, a small number of CustomerIDs genuinely have more than one country recorded across their order history.
+- Revenue grew across the dataset's roughly thirteen month window, December 2010 through part of December 2011, reaching a cumulative running total of 10,644,560.42. November 2011 stands out sharply as the strongest single month at 1,509,496.33, more than double most earlier months, consistent with pre holiday season buying
+- The highest revenue line item in the raw product ranking is DOTCOM POSTAGE, a shipping charge rather than a genuine product, along with POST and M (Manual) also appearing in the top twenty. Filtering those out, the strongest actual products by revenue are WHITE HANGING HEART T-LIGHT HOLDER, PARTY BUNTING, REGENCY CAKESTAND 3 TIER, and PAPER CRAFT LITTLE BIRDIE
+- The same handful of top products repeatedly appear as the best seller across many different countries when ranked individually per country, suggesting demand for these items is broad rather than concentrated in one region
+- Grouping revenue by customer and country together returned 8 more rows than grouping by customer alone, confirmed evidence of the multi country customer quirk documented and corrected in `notes.md`, a small number of CustomerIDs genuinely have more than one country recorded across their order history
 
 ## Author
-
-Pusplata Singh
 [LinkedIn](https://linkedin.com/in/pusplatasingh) | [GitHub](https://github.com/pusplatasingh)
