@@ -1,6 +1,6 @@
 # E-commerce Sales and Customer Analysis (SQL)
 
-A SQL portfolio project analyzing the classic **Online Retail** dataset using MySQL. The project takes a single messy flat file, normalizes it into a proper relational structure, and answers realistic business questions using joins, aggregation, subqueries, and window functions.
+A SQL portfolio project analyzing the classic **Online Retail** dataset using MySQL. The project takes a single messy flat file, normalizes it into a proper relational structure, and answers realistic business questions using joins, aggregation, subqueries, and window functions
 
 ## Tech Skills
 
@@ -13,7 +13,7 @@ A SQL portfolio project analyzing the classic **Online Retail** dataset using My
 
 ## Dataset
 
-Online Retail dataset, transactional data for a UK based online retailer, containing invoice level records of products, quantities, prices, customers, and countries.
+Online Retail dataset, transactional data for a UK based online retailer, containing invoice level records of products, quantities, prices, customers, and countries
 
 Columns: `InvoiceNo`, `StockCode`, `Description`, `Quantity`, `InvoiceDate`, `UnitPrice`, `CustomerID`, `Country`
 
